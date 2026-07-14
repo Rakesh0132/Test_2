@@ -1,0 +1,5 @@
+temp = int(input("enter the temperature: "))
+fahr = list(map(lambda x: (x*9/5)+32, [temp]))
+temp_abv_100f = list(filter(lambda x:x>100, fahr))
+print("temp in fahrenheit:", fahr)
+print("temp above 100 fahrenheit:", temp_abv_100f)
